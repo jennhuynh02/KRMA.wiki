@@ -13,6 +13,8 @@ May 13, 2020 Wednesday
 
 
 May 14, 2020 Thursday
+- [ ] Signup Form Component & Container
+- [ ] Login Form Component & Container
 
 
 May 15, 2020 Friday
@@ -20,7 +22,5 @@ May 15, 2020 Friday
 
 
 FEATURE BRANCHES:
-- [ ] Signup Form Component & Container
-- [ ] Login Form Component & Container
 
 
