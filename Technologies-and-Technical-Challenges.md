@@ -1,10 +1,10 @@
 Technologies to be used:
-MongoDB
-Express
-React
-Node
-Axios
-Redux
++ MongoDB
++ Express
++ React
++ Node
++ Axios
++ Redux
 
 Technical challenges will include:
 
