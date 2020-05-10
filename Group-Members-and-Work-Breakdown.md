@@ -1,8 +1,10 @@
 GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer review/approval.
-
+- [ ] Protect Master Branch
+- [ ] Plan database schema
 
 May 11, 2020 Monday
 - [ ] MongoDB cluster database/user setup
+- [ ] AWS S3 
 
 May 12, 2020 Tuesday
 
