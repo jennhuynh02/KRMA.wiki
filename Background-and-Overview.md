@@ -5,3 +5,6 @@ Aims:
 * Provide a user experience that feels interactive and rewarding.
 * Give users a sense of continuity by allowing them to save content.
 * Implement a method of reviewing and managing treasure box content and user accounts for administrators.
+
+Group Leader: Jennifer Huynh
+Group Members: Jennifer Huynh, James Jiang, Michael Murry, Joshua Silva-Roland
