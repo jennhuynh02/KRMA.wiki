@@ -2,7 +2,7 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 
 
 May 11, 2020 Monday
-
+- [ ] MongoDB cluster database/user setup
 
 May 12, 2020 Tuesday
 
