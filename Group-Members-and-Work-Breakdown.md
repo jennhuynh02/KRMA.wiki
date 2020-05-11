@@ -29,7 +29,6 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 
 
 FEATURE BRANCHES:
-- [ ] Signup Form Component & Container
-- [ ] Login Form Component & Container
+
 
 
