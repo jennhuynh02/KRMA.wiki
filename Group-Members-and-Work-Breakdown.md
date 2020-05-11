@@ -18,7 +18,7 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 - [ ] Seed DB (James)
 
 **Frontend**
-- [ ] Toggle between Login/Signup Splash Page (Joshua)
+- [ ] Toggle between Login/Signup Splash Page on Main Page (Joshua)
 
 ### May 13, 2020 Wednesday
 
