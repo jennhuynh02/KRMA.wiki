@@ -13,6 +13,8 @@ Backend:
 Frontend:
 - [ ] User Auths Login + Signup Container/Component (Joshua)
 - [ ] Navigation Bar Container/Component (Joshua)
+- [ ] Treasure Page Container/Component (Michael)
+- [ ] Treasure Box Container/Component (Joshua)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
 - [ ] AWS submission form (Jennifer)
 
@@ -31,10 +33,6 @@ Frontend:
 
 
 ### May 15, 2020 Friday
-
-
-
-FEATURE BRANCHES:
 
 
 
