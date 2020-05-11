@@ -7,7 +7,7 @@ Backend:
 - [x] MongoDB cluster database/user setup (Jennifer)
 - [x] Initial File Setup (Jennifer)
 - [x] Backend User Auth (James)
-- [ ] Routing (Michael)
+- [x] Routing (Michael)
 - [ ] AWS S3 setup (Jennifer)
 
 Frontend:
