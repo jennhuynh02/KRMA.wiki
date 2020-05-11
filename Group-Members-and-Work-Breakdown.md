@@ -1,16 +1,17 @@
 GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer review/approval.
 - [x] Protect Master Branch
+- [x] Initial Setup
 
 ### May 11, 2020 Monday
 **Backend**
-- [ ] MongoDB cluster database/user setup (Jennifer)
-- [ ] AWS S3 (Michael)
+- [x] MongoDB cluster database/user setup (Jennifer)
+- [ ] AWS S3 setup (Jennifer)
 - [ ] Backend User Auth (James)
-- [ ] Entry File + Store/Component/Provider etc.
+- [ ] Routing (Michael)
 
 **Frontend**
 - [ ] User Auths Login + Signup Container/Component (Joshua)
-- [ ] 
+- [x] Entry File + Store/Root/Main Page etc. (Jennifer)
 
 ### May 12, 2020 Tuesday
 - [ ] Toggle between Login/Signup Splash Page (Joshua)
