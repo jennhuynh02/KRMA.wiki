@@ -5,9 +5,9 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 ### May 11, 2020 Monday
 **Backend**
 - [x] MongoDB cluster database/user setup (Jennifer)
-- [ ] AWS S3 setup (Jennifer)
 - [ ] Backend User Auth (James)
 - [ ] Routing (Michael)
+- [ ] AWS S3 setup (Jennifer)
 
 **Frontend**
 - [ ] User Auths Login + Signup Container/Component (Joshua)
