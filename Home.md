@@ -1,7 +1,11 @@
-Welcome to the Treasure-Box wiki!
+# Welcome to the Treasure-Box wiki!
 
-[Background and Overview](https://github.com/jennhuynh02/treasure-box/wiki/Background-and-Overview)
+Link to live webpage: Coming Soon!!
 
-[Functionality and MVPs](https://github.com/jennhuynh02/treasure-box/wiki/Functionality-and-MVP)
+## Question Aura Design Documents:
 
-[Technologies and Challenges](https://github.com/jennhuynh02/treasure-box/wiki/Technologies-and-Technical-Challenges)
+* [Background and Overview](https://github.com/jennhuynh02/treasure-box/wiki/Background-and-Overview)
+
+* [Functionality and MVPs](https://github.com/jennhuynh02/treasure-box/wiki/Functionality-and-MVP)
+
+* [Technologies and Challenges](https://github.com/jennhuynh02/treasure-box/wiki/Technologies-and-Technical-Challenges)
