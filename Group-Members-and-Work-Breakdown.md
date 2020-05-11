@@ -1,10 +1,11 @@
 GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer review/approval.
 - [x] Protect Master Branch
-- [x] Initial Setup
+- [ ] Deploy app to Heroku
 
 ### May 11, 2020 Monday
 Backend:
 - [x] MongoDB cluster database/user setup (Jennifer)
+- [x] Initial File Setup (Jennifer)
 - [ ] Backend User Auth (James)
 - [ ] Routing (Michael)
 - [ ] AWS S3 setup (Jennifer)
@@ -12,6 +13,7 @@ Backend:
 Frontend:
 - [ ] User Auths Login + Signup Container/Component (Joshua)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
+- [ ] AWS submission form (Jennifer)
 
 ### May 12, 2020 Tuesday
 Backend:
