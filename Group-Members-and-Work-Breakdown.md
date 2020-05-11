@@ -8,6 +8,7 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 - [ ] Plan database schema (James)
 - [ ] User Auths Session util, actions, reducer
 - [ ] Entry File + Store/Component/Provider etc.
+
 **Frontend**
 - [ ] User Auths Login Container/Component (Joshua)
 - [ ] User Auths Signup Container/Component (Joshua)
