@@ -6,13 +6,13 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 Backend:
 - [x] MongoDB cluster database/user setup (Jennifer)
 - [x] Initial File Setup (Jennifer)
-- [ ] Backend User Auth (James)
+- [x] Backend User Auth (James)
 - [ ] Routing (Michael)
 - [ ] AWS S3 setup (Jennifer)
 
 Frontend:
 - [ ] User Auths Login + Signup Container/Component (Joshua)
-- [ ] Navigation Bar Container/Component (Joshua)
+- [x] Navigation Bar Container/Component (Joshua)
 - [ ] TreasureIsland Page Container/Component (Michael)
 - [ ] Treasure Box Container/Component (Joshua)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
