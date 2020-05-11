@@ -20,8 +20,7 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 
 
 ### May 14, 2020 Thursday
-- [ ] 
-- [ ] 
+
 
 
 ### May 15, 2020 Friday
