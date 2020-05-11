@@ -11,7 +11,7 @@ Backend:
 - [ ] AWS S3 setup (Jennifer)
 
 Frontend:
-- [ ] User Auths Login + Signup Container/Component (Joshua)
+- [x] User Auths Login + Signup Container/Component (Joshua)
 - [x] Navigation Bar Container/Component (Joshua)
 - [ ] TreasureIsland Page Container/Component (Michael)
 - [ ] Treasure Box Container/Component (Joshua)
