@@ -3,21 +3,21 @@ GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer revi
 - [x] Initial Setup
 
 ### May 11, 2020 Monday
-Backend
+Backend:
 - [x] MongoDB cluster database/user setup (Jennifer)
 - [ ] Backend User Auth (James)
 - [ ] Routing (Michael)
 - [ ] AWS S3 setup (Jennifer)
 
-Frontend
+Frontend:
 - [ ] User Auths Login + Signup Container/Component (Joshua)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
 
 ### May 12, 2020 Tuesday
-Backend
+Backend:
 - [ ] Seed DB (James)
 
-Frontend
+Frontend:
 - [ ] Toggle between Login/Signup Splash Page on Main Page (Joshua)
 
 ### May 13, 2020 Wednesday
