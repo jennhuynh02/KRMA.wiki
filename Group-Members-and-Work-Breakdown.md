@@ -24,6 +24,7 @@ Backend:
 Frontend:
 - [ ] Treasure Box HTML Favicon (Michael)
 - [ ] Treasure Box Container/Component (Michael)
+- [ ] Collections Page Container/Component (Michael)
 - [ ] TreasureIsland Page Container/Component (Jennifer)
 - [x] Frontend Navigation Routes (Jennifer)
 - [ ] AWS submission form (Joshua)
@@ -34,9 +35,8 @@ Backend:
 - [ ] Flagged Content Reports schema (James)
 
 Frontend:
-- [ ] Collections Page Container/Component (Michael)
 - [ ] Admin & Guest User login buttons (Jennifer)
-- [ ] Flagged Content Reports Form (Joshua)
+- [ ] Flagged Content Reports Form - modal (Joshua)
 
 ### May 14, 2020 Thursday
 
