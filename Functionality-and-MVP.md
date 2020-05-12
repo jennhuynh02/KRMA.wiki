@@ -1,6 +1,6 @@
 ## MVPs
 (1) User Auth:  
-- [ ] Sign in, Sign up, Sign out
+- [x] Sign in, Sign up, Sign out
 - [ ] Guest demo login (aka portal) disguised
 
 (2) Moderator Account: 
@@ -22,12 +22,12 @@
 
 ## Additional:
 ### Backend
-- [ ] Setup Git and AWS
-- [ ] Setup a git repo (protect master branch)
+- [x] Setup Git and MongoDB
+- [x] Setup a git repo (protect master branch)
 - [ ] Setup AWS (schema needs to be planned out thoroughly)
 
 ### Frontend
 - [ ] Michael’s logo for the site icon
 Splash Page:
-- [ ] Two side by side components, left side has two buttons, admin and guest login button.  Right side had login section.  Background will be an image of golden treasure.
-- [ ] Email hyperlink that leads to sign up page.  Instead of session button logins, it will toggle to be a sign up form component on the left side, with login form component still on the right.
+- [x] Two side by side components.  Left side has signup form.  Right side has login section two buttons, admin and guest login button.  Background will be an image of golden treasure.
+
