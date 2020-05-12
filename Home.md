@@ -10,5 +10,5 @@ Link to live webpage: Coming Soon!!
 
 * [Technologies and Challenges](https://github.com/jennhuynh02/treasure-box/wiki/Technologies-and-Technical-Challenges)
 
-****Group Leader: Jennifer Huynh  
-****Group Members: Jennifer Huynh, James Jiang, Michael Murry, Joshua Silva-Roland
+**Group Leader:** Jennifer Huynh  
+**Group Members:** James Jiang, Michael Murry, Joshua Silva-Roland, Jennifer Huynh
