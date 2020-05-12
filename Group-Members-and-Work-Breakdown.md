@@ -20,6 +20,7 @@ Backend:
 - [ ] AWS S3 setup (James)
 - [ ] Seed DB (James)
 - [ ] Treasure Box actions (Michael)
+- [ ] Admin Account Portal/Auth Route (Jennifer)
 - [ ] Admin Account Treasure Box CRUD features (Jennifer)
 
 Frontend:
