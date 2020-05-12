@@ -35,9 +35,10 @@ Frontend:
 ### May 13, 2020 Wednesday
 Backend:
 - [ ] Flagged Content Reports schema (James)
-- [ ] Admin Account flagged reports inbox (Jennifer)
+- [ ] Admin Account flagged reports CRUD actions (Jennifer)
 
 Frontend:
+- [ ] Admin Account flagged reports inbox (Jennifer)
 
 ### May 14, 2020 Thursday
 
