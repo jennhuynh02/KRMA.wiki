@@ -8,22 +8,22 @@ Backend:
 - [x] Initial File Setup (Jennifer)
 - [x] Backend User Auth (James)
 - [x] Routing (Michael)
-- [x] AWS S3 setup (James)
+- [ ] AWS S3 setup (James)
 
 Frontend:
 - [x] User Auths Login + Signup Container/Component (Joshua)
 - [x] Navigation Bar Container/Component (Joshua)
-- [ ] TreasureIsland Page Container/Component (Michael)
-- [ ] Treasure Box Container/Component (Michael)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
-- [x] AWS submission form (James)
+- [ ] AWS submission form (James)
+- [ ] Login/Signup Splash Page on Main Page (Jennifer)
 
 ### May 12, 2020 Tuesday
 Backend:
 - [ ] Seed DB (James)
 
 Frontend:
-- [ ] Toggle between Login/Signup Splash Page on Main Page (Joshua)
+- [ ] TreasureIsland Page Container/Component (Michael)
+- [ ] Treasure Box Container/Component (Michael)
 
 ### May 13, 2020 Wednesday
 
