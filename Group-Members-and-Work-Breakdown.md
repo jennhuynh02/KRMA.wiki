@@ -30,7 +30,7 @@ Frontend:
 - [ ] Admin & Guest User login buttons (Jennifer)
 - [ ] Flagged Content Reports Form - modal (Jennifer)
 - [x] Frontend Navigation Routes (Jennifer)
-- [ ] AWS submission form (Joshua)
+- [ ] AWS submission form (James)
 
 ### May 13, 2020 Wednesday
 Backend:
