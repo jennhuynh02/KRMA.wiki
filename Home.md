@@ -10,5 +10,7 @@ Link to live webpage: https://treasure-box.herokuapp.com/#/
 
 * [Technologies and Challenges](https://github.com/jennhuynh02/treasure-box/wiki/Technologies-and-Technical-Challenges)
 
+* [Group Members and Work Breakdown](https://github.com/jennhuynh02/treasure-box/wiki/Group-Members-and-Work-Breakdown)
+
 **Group Leader:** Jennifer Huynh  
 **Group Members:** James Jiang, Michael Murry, Joshua Silva-Roland, Jennifer Huynh
