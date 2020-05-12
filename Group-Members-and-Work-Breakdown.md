@@ -1,6 +1,6 @@
 GITHUB WORKFLOW: Each git pull request will be assigned to a buddy for peer review/approval.
 - [x] Protect Master Branch
-- [ ] Deploy app to Heroku
+- [x] Deploy app to Heroku (Jennifer)
 
 ### May 11, 2020 Monday
 Backend:
@@ -8,15 +8,15 @@ Backend:
 - [x] Initial File Setup (Jennifer)
 - [x] Backend User Auth (James)
 - [x] Routing (Michael)
-- [ ] AWS S3 setup (Jennifer)
+- [x] AWS S3 setup (James)
 
 Frontend:
 - [x] User Auths Login + Signup Container/Component (Joshua)
 - [x] Navigation Bar Container/Component (Joshua)
 - [ ] TreasureIsland Page Container/Component (Michael)
-- [ ] Treasure Box Container/Component (Joshua)
+- [ ] Treasure Box Container/Component (Michael)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
-- [ ] AWS submission form (Jennifer)
+- [x] AWS submission form (James)
 
 ### May 12, 2020 Tuesday
 Backend:
