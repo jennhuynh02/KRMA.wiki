@@ -23,9 +23,9 @@ Backend:
 - [ ] Admin Account Treasure Box CRUD features (Jennifer)
 
 Frontend:
-- [ ] Treasure Box HTML Favicon (Michael)
+- [ ] Treasure Box HTML Favicon (Joshua)
 - [ ] Treasure Box Container/Component (Michael)
-- [ ] Collections Page Container/Component (Michael)
+- [ ] Collections Page Container/Component (Joshua)
 - [ ] TreasureIsland Page Container/Component (Joshua)
 - [ ] Admin & Guest User login buttons (Jennifer)
 - [ ] Flagged Content Reports Form - modal (Jennifer)
