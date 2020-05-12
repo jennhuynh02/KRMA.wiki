@@ -24,7 +24,7 @@ Backend:
 
 Frontend:
 - [ ] Treasure Box Container/Component (Michael)
-- [ ] Treasure Box HTML Favicon (Joshua)
+- [x] Treasure Box HTML Favicon (Michael)
 - [ ] Collections Page Container/Component (Joshua)
 - [ ] TreasureIsland Page Container/Component (Joshua)
 - [ ] Admin & Guest User login buttons (Jennifer)
