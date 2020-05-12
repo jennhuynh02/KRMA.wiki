@@ -28,7 +28,13 @@ Frontend:
 - [ ] AWS submission form (Joshua)
 
 ### May 13, 2020 Wednesday
+Backend:
+- [ ] Admin Account (Michael)
+- [ ] Flagged Content Reports schema (James)
 
+Frontend:
+- [ ] Admin & Guest User login buttons (Jennifer)
+- [ ] Flagged Content Reports Form (Joshua)
 
 ### May 14, 2020 Thursday
 
