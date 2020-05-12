@@ -25,7 +25,6 @@ Backend:
 Frontend:
 - [ ] TreasureIsland Page Container/Component (Michael)
 - [ ] Treasure Box Container/Component (Michael)
-- [ ] Login/Signup Splash Page CSS (Joshua)
 
 ### May 13, 2020 Wednesday
 
