@@ -1,6 +1,6 @@
 # Welcome to the Treasure-Box wiki!
 
-Link to live webpage: Coming Soon!!
+Link to live webpage: https://treasure-box.herokuapp.com/#/
 
 ## Question Aura Design Documents:
 
