@@ -24,7 +24,7 @@ Backend:
 Frontend:
 - [ ] TreasureIsland Page Container/Component (Jennifer)
 - [ ] Treasure Box Container/Component (Michael)
-- [ ] Routes (Jennifer)
+- [x] Frontend Navigation Routes (Jennifer)
 - [ ] AWS submission form (Joshua)
 
 ### May 13, 2020 Wednesday
