@@ -31,14 +31,15 @@ Frontend:
 Backend:
 - [ ] Flagged Content Reports schema (James)
 - [ ] Treasure Box actions (Michael)
-- [ ] Admin Account Treasure Box CRUD features (Jennifer)
+- [ ] Admin Account Treasure Box CRUD features (James)
+- [ ] User Collection CRUD features (James)
 - [ ] Admin Account flagged reports CRUD actions (Jennifer)
 - [ ] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
+- [ ] Admin Account Treasure Box Container and Component features (James)
+- [ ] Collection Page Container/Component (Jennifer)
 - [ ] Admin Account flagged reports inbox (Jennifer)
-- [ ] Treasure Box Container/Component (Michael)
-- [ ] Collections Page Container/Component (Jennifer)
 - [ ] TreasureIsland Page Container/Component (Jennifer)
 
 
