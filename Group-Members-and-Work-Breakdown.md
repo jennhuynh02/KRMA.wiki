@@ -19,6 +19,7 @@ Frontend:
 Backend:
 - [x] AWS S3 setup (James)
 - [x] Admin Account Portal/Auth Route (Jennifer)
+- [x] Treasure Box actions (James)
 
 Frontend:
 - [x] Treasure Box HTML Favicon (Michael)
@@ -30,7 +31,6 @@ Frontend:
 ### May 13, 2020 Wednesday
 Backend:
 - [ ] Flagged Content Reports schema (James)
-- [ ] Treasure Box actions (Michael)
 - [ ] Admin Account Treasure Box CRUD features (James)
 - [ ] User Collection CRUD features (James)
 - [ ] Admin Account flagged reports CRUD actions (Jennifer)
@@ -38,7 +38,7 @@ Backend:
 
 Frontend:
 - [ ] Admin Account Treasure Box Container and Component features (James)
-- [ ] Collection Page Container/Component (Jennifer)
+- [ ] Collection Page Container/Component (Joshua)
 - [ ] Admin Account flagged reports inbox (Jennifer)
 - [ ] TreasureIsland Page Container/Component (Jennifer)
 
