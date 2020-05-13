@@ -32,14 +32,13 @@ Frontend:
 
 ### May 13, 2020 Wednesday
 Backend:
-- [ ] Flagged Content Reports schema (James)
-- [ ] Admin Account Treasure Box CRUD features (James)
-- [ ] User Collection CRUD features (James)
-- [ ] Admin Account flagged reports CRUD actions (Jennifer)
+- [x] Flagged Content Reports schema (James)
+- [ ] Admin Account Treasure Box create, retrieve current, retrieve new, delete features (James)
+- [ ] User Collection CRUD features (Michael)
+- [ ] Admin Account flagged reports CRUD actions (James)
 - [ ] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
-- [ ] Admin Account Treasure Box Container and Component features (James)
 - [ ] Collection Page Container/Component (Jennifer)
 - [ ] Admin Account flagged reports inbox (Jennifer)
 
