@@ -18,28 +18,30 @@ Frontend:
 ### May 12, 2020 Tuesday
 Backend:
 - [x] AWS S3 setup (James)
-- [ ] Seed DB (James - collect content from all team members)
-- [ ] Treasure Box actions (Michael)
 - [x] Admin Account Portal/Auth Route (Jennifer)
-- [ ] Admin Account Treasure Box CRUD features (Jennifer)
 
 Frontend:
-- [ ] Treasure Box Container/Component (Michael)
 - [x] Treasure Box HTML Favicon (Michael)
-- [ ] Collections Page Container/Component (Joshua)
-- [ ] TreasureIsland Page Container/Component (Joshua)
 - [x] Admin & Guest User login buttons (Jennifer)
-- [ ] Treasure Upload & Flagged Content Reports Form -via MODAL (Joshua)
+- [x] Treasure Upload & Flagged Content Reports Form -via MODAL (Joshua)
 - [x] Frontend Navigation Routes (Jennifer)
 - [x] AWS submission form (James)
 
 ### May 13, 2020 Wednesday
 Backend:
 - [ ] Flagged Content Reports schema (James)
+- [ ] Treasure Box actions (Michael)
+- [ ] Admin Account Treasure Box CRUD features (Jennifer)
 - [ ] Admin Account flagged reports CRUD actions (Jennifer)
+- [ ] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
 - [ ] Admin Account flagged reports inbox (Jennifer)
+- [ ] Treasure Box Container/Component (Michael)
+- [ ] Collections Page Container/Component (Jennifer)
+- [ ] TreasureIsland Page Container/Component (Jennifer)
+
+
 
 ### May 14, 2020 Thursday
 
