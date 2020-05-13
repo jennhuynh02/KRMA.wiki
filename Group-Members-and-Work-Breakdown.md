@@ -19,6 +19,8 @@ Frontend:
 Backend:
 - [x] AWS S3 setup (James)
 - [x] Admin Account Portal/Auth Route (Jennifer)
+- [x] TreasureIsland Page Container/Component (Jennifer)
+
 - [x] Treasure Box actions (James)
 
 Frontend:
@@ -38,9 +40,8 @@ Backend:
 
 Frontend:
 - [ ] Admin Account Treasure Box Container and Component features (James)
-- [ ] Collection Page Container/Component (Joshua)
+- [ ] Collection Page Container/Component (Jennifer)
 - [ ] Admin Account flagged reports inbox (Jennifer)
-- [ ] TreasureIsland Page Container/Component (Jennifer)
 
 
 
