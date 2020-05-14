@@ -34,6 +34,7 @@ Frontend:
 Backend:
 - [x] Flagged Content Reports schema (James)
 - [ ] Admin Account Treasure Box create, retrieve current, retrieve new, delete features (James)
+- [ ] DINO setup
 - [ ] User Collection CRUD features (Michael)
 - [ ] Admin Account flagged reports CRUD actions (James)
 - [ ] Seed DB (Joshua - collect content from all team members)
