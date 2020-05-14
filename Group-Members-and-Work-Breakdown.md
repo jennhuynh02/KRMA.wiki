@@ -20,7 +20,6 @@ Backend:
 - [x] AWS S3 setup (James)
 - [x] Admin Account Portal/Auth Route (Jennifer)
 - [x] TreasureIsland Page Container/Component (Jennifer)
-
 - [x] Treasure Box actions (James)
 
 Frontend:
@@ -33,16 +32,15 @@ Frontend:
 ### May 13, 2020 Wednesday
 Backend:
 - [x] Flagged Content Reports schema (James)
-- [ ] Admin Account Treasure Box create, retrieve current, retrieve new, delete features (James)
-- [ ] DINO setup
+- [x] Admin Account Treasure Box create, retrieve current, retrieve new, delete features (James)
+- [x] DINO setup
 - [ ] User Collection CRUD features (Michael)
 - [ ] Admin Account flagged reports CRUD actions (James)
 - [ ] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
-- [ ] Collection Page Container/Component (Jennifer)
+- [x] Collection Page Container/Component (Jennifer)
 - [ ] Admin Account flagged reports inbox (Jennifer)
-
 
 
 ### May 14, 2020 Thursday
