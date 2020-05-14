@@ -47,8 +47,8 @@ Backend:
 - [ ] Update Treasure Owner Id Method (Joshua)
 
 Frontend:
-- [ ] Admin Account flagged reports inbox (Jennifer)
-- [ ] Admin Account flagged reports CRUD actions (Jennifer)
+- [ ] Admin Account flagged reports inbox and actions per issue (Jennifer)
+- [ ] Read Me (Michael)
 
 
 ### May 15, 2020 Friday
