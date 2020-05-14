@@ -35,21 +35,20 @@ Backend:
 - [x] Admin Account Treasure Box create, retrieve current, retrieve new, delete features (James)
 - [x] DINO setup
 - [x] User Treasure delete feature (Jennifer)
-- [ ] Admin Account flagged reports CRUD actions (James)
 - [x] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
-- [x] Collection Page Container/Component (Jennifer)
+- [x] Design all webpages (Jennifer)
 
 
 ### May 14, 2020 Thursday
 Backend:
 - [ ] Flagged Content Reports Create/Update Methods (James)
-
+- [ ] Update Treasure Owner Id Method (Joshua)
 
 Frontend:
 - [ ] Admin Account flagged reports inbox (Jennifer)
-- [ ] Admin Account flagged reports CRUD actions (James)
+- [ ] Admin Account flagged reports CRUD actions (Jennifer)
 
 
 ### May 15, 2020 Friday
