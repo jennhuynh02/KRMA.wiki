@@ -43,13 +43,14 @@ Frontend:
 
 ### May 14, 2020 Thursday
 Backend:
+- [x] Key Count Edit/Render (James)
 - [ ] Flagged Content Reports Create/Update Methods (James)
-- [x] Key Count Edit/Render  (James)
 - [ ] Update Treasure Owner Id Method (James)
 
 Frontend:
 - [ ] Admin Account flagged reports inbox and actions per issue (Jennifer)
-- [x] Read Me (Michael)
+- [ ] Key Limitations for Treasure Withdrawal (James & Jennifer)
+- [x] Read Me (Michael & Josh)
 - [x] CSS Styling (Michael & Jennifer)
 
 ### May 15, 2020 Friday
