@@ -44,16 +44,27 @@ Frontend:
 ### May 14, 2020 Thursday
 Backend:
 - [x] Key Count Edit/Render (James)
-- [ ] Flagged Content Reports Create/Update Methods (James)
-- [ ] Update Treasure Owner Id Method (James)
+- [x] Update Treasure Owner Id Method (James)
 
 Frontend:
-- [ ] Admin Account flagged reports inbox and actions per issue (Jennifer)
-- [ ] Key Limitations for Treasure Withdrawal (James & Jennifer)
+- [x] Key Limitations for Treasure Withdrawal (James & Jennifer)
 - [x] Read Me (Michael & Josh)
 - [x] CSS Styling (Michael & Jennifer)
 
-### May 15, 2020 Friday
+### May 15-17, 2020 Friday, Saturday, Sunday (Finishing touches)
+For reports page:
+- [ ] Flagged Content Reports Create/Update Methods (James)
+Method to update user: treasure item :id so that it will be blacklisted by this user - create a blacklisted items hash for each user.  User will never receive this particular item again when fetching from the treasure box.
 
+For admin items, item, and retrieve treasure:
+- [ ] Render preview for urls.
+- [ ] Add report item as inappropriate on collection item component.
+- [ ] Create method to report treasure and render a message to user that item has been flagged.
+- [ ] Change height and width to display nicely.
+- [ ] Edit delete button.
+- [ ] Style boxes rendering treasures that are other than pictures.
+
+For treasure island page:
+- [ ] Render successful upload message upon submit.
 
 
