@@ -64,6 +64,7 @@ For admin items, item, and retrieve treasure:
 - [ ] Edit delete button.
 - [ ] Style boxes rendering treasures that are other than pictures.
 - [ ] Seed treasure thoughtfully.
+- [ ] Items shift upon hover, to indicate to user that it is a selection that can be clicked.
 
 For treasure island page:
 - [ ] Render successful upload message upon submit.
