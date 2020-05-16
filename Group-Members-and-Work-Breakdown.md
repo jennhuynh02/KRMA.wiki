@@ -68,5 +68,5 @@ For admin items, item, and retrieve treasure:
 
 For treasure island page:
 - [ ] Render successful upload message upon submit.
-
+- [ ] Make sure modal closes upon onclick outside of child modal.
 
