@@ -63,6 +63,7 @@ For admin items, item, and retrieve treasure:
 - [ ] Change height and width to display nicely.
 - [ ] Edit delete button.
 - [ ] Style boxes rendering treasures that are other than pictures.
+- [ ] Seed treasure thoughtfully.
 
 For treasure island page:
 - [ ] Render successful upload message upon submit.
