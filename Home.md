@@ -1,4 +1,4 @@
-# Welcome to the Treasure-Box wiki!
+# Welcome to the Treasure Box wiki!
 
 Link to live webpage: https://treasure-box.herokuapp.com/
 
