@@ -2,7 +2,7 @@
 
 Link to live webpage: https://treasure-box.herokuapp.com/
 
-## Question Aura Design Documents:
+## Treasure Box Design Documents:
 
 * [Background and Overview](https://github.com/jennhuynh02/treasure-box/wiki/Background-and-Overview)
 
