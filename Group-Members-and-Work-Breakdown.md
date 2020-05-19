@@ -67,6 +67,6 @@ For admin items, item, and retrieve treasure:
 - [ ] Items shift upon hover, to indicate to user that it is a selection that can be clicked.
 
 For treasure island page:
-- [] Render successful upload message upon submit.
+- [ ] Render successful upload message upon submit.
 - [x] Make sure modal closes upon onclick outside of child modal. (Jennifer)
 
