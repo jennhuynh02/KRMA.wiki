@@ -25,7 +25,7 @@ Backend:
 Frontend:
 - [x] Treasure Box HTML Favicon (Michael)
 - [x] Admin & Guest User login buttons (Jennifer)
-- [x] Treasure Upload & Flagged Content Reports Form -via MODAL (Joshua)
+- [x] Treasure Upload & Flagged Content Reports Form -via MODAL (Joshua & Jennifer)
 - [x] Frontend Navigation Routes (Jennifer)
 - [x] AWS submission form (James)
 
