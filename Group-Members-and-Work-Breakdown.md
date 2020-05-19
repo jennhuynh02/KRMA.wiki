@@ -57,16 +57,16 @@ For reports page:
 Method to update user: treasure item :id so that it will be blacklisted by this user - create a blacklisted items hash for each user.  User will never receive this particular item again when fetching from the treasure box.
 
 For admin items, item, and retrieve treasure:
-- [ ] Render preview for urls.
-- [ ] Add report item as inappropriate on collection item component.
-- [ ] Create method to report treasure and render a message to user that item has been flagged.
-- [ ] Change height and width to display nicely.
-- [ ] Edit delete button.
-- [ ] Style boxes rendering treasures that are other than pictures.
-- [ ] Seed treasure thoughtfully.
+- [ ] Render preview for urls. (Jennifer
+- [ ] Add report item as inappropriate on collection item component. (James)
+- [ ] Create method to report treasure and render a message to user that item has been flagged. (James)
+- [ ] Change height and width to display nicely. 
+- [ ] Edit delete button. (James and Jennifer)
+- [ ] Style boxes rendering treasures that are other than pictures. (Jennifer)
+- [x] Seed treasure thoughtfully. (Team)
 - [ ] Items shift upon hover, to indicate to user that it is a selection that can be clicked.
 
 For treasure island page:
-- [ ] Render successful upload message upon submit.
-- [ ] Make sure modal closes upon onclick outside of child modal.
+- [] Render successful upload message upon submit.
+- [x] Make sure modal closes upon onclick outside of child modal. (Jennifer)
 
