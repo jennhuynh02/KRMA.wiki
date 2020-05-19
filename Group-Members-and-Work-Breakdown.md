@@ -57,8 +57,8 @@ Method to update user: treasure item :id so that it will be blacklisted by this 
 
 For admin items, item, and retrieve treasure:
 - [x] Render preview for urls. (Jennifer
-- [ x Add report item as inappropriate on collection item component. (James)
-- [ x Create method to report treasure and render a message to user that item has been flagged. (James)
+- [x] Add report item as inappropriate on collection item component. (James)
+- [x] Create method to report treasure and render a message to user that item has been flagged. (James)
 - [ ] Change height and width to display nicely. 
 - [x] Edit delete button. (James and Jennifer)
 - [x] Style boxes rendering treasures that are other than pictures. (Jennifer)
