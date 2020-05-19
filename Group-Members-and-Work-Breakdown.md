@@ -11,7 +11,7 @@ Backend:
 
 Frontend:
 - [x] User Auths Login + Signup Container/Component (Joshua)
-- [x] Navigation Bar Container/Component (Joshua)
+- [x] Navigation Bar Container/Component (Jennifer)
 - [x] Entry File + Store/Root/Main Page etc. (Jennifer)
 - [x] Login/Signup Splash Page on Main Page (Jennifer)
 
