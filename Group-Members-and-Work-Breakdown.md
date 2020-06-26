@@ -59,13 +59,13 @@ For admin items, item, and retrieve treasure:
 - [x] Render preview for urls. (Jennifer
 - [x] Add report item as inappropriate on collection item component. (James)
 - [x] Create method to report treasure and render a message to user that item has been flagged. (James)
-- [ ] Change height and width to display nicely. 
+- [x] Change height and width to display nicely.(James)
 - [x] Edit delete button. (James and Jennifer)
 - [x] Style boxes rendering treasures that are other than pictures. (Jennifer)
 - [x] Seed treasure thoughtfully. (Team)
-- [ ] Items shift upon hover, to indicate to user that it is a selection that can be clicked.
+- [x] Items shift upon hover, to indicate to user that it is a selection that can be clicked. (James)
 
-For treasure island page:
-- [ ] Render successful upload message upon submit.
+For upload page:
+- [x] Render successful upload message upon submit. (James)
 - [x] Make sure modal closes upon onclick outside of child modal. (Jennifer)
 
