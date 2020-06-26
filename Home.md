@@ -1,6 +1,6 @@
 # Welcome to the KRMA wiki!
 
-Link to live webpage: https://treasure-box.herokuapp.com/
+Link to live webpage: https://krmaa.herokuapp.com/
 
 ## KRMA Design Documents:
 
