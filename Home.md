@@ -1,8 +1,8 @@
-# Welcome to the Treasure Box wiki!
+# Welcome to the KRMA wiki!
 
 Link to live webpage: https://treasure-box.herokuapp.com/
 
-## Treasure Box Design Documents:
+## KRMA Design Documents:
 
 * [Background and Overview](https://github.com/jennhuynh02/treasure-box/wiki/Background-and-Overview)
 
