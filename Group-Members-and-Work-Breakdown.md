@@ -19,13 +19,13 @@ Frontend:
 Backend:
 - [x] AWS S3 setup (James)
 - [x] Admin Account Portal/Auth Route (Jennifer)
-- [x] TreasureIsland Page Container/Component (Jennifer)
-- [x] Treasure Box actions (James)
+- [x] Upload Page Container/Component (Jennifer)
+- [x] Upload actions (James)
 
 Frontend:
-- [x] Treasure Box HTML Favicon (Michael)
+- [x] KRMA HTML Favicon (James)
 - [x] Admin & Guest User login buttons (Jennifer)
-- [x] Treasure Upload & Flagged Content Reports Form -via MODAL (Joshua & Jennifer)
+- [x] KRMA upload & Flagged Content Reports Form -via MODAL (James, Joshua & Jennifer)
 - [x] Frontend Navigation Routes (Jennifer)
 - [x] AWS submission form (James)
 
@@ -38,7 +38,7 @@ Backend:
 - [x] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
-- [x] Design all webpages (Jennifer)
+- [x] Design all webpages (James)
 
 ### May 14, 2020 Thursday
 Backend:
@@ -53,13 +53,13 @@ Frontend:
 ### May 15-17, 2020 Friday, Saturday, Sunday (Finishing touches)
 For reports page:
 - [x] Flagged Content Reports Create/Update Methods (James)
-Method to update user: treasure item :id so that it will be blacklisted by this user - create a blacklisted items hash for each user.  User will never receive this particular item again when fetching from the treasure box.
+Method to update user: karma item :id so that it will be blacklisted by this user - create a blacklisted items hash for each user.  User will never receive this particular item again when fetching from the treasure box. (James)
 
 For admin items, item, and retrieve treasure:
-- [x] Render preview for urls. (Jennifer
+- [x] Render preview for urls. (Jennifer)
 - [x] Add report item as inappropriate on collection item component. (James)
 - [x] Create method to report treasure and render a message to user that item has been flagged. (James)
-- [x] Change height and width to display nicely.(James)
+- [x] Change height and width to display nicely. (James)
 - [x] Edit delete button. (James and Jennifer)
 - [x] Style boxes rendering treasures that are other than pictures. (Jennifer)
 - [x] Seed treasure thoughtfully. (Team)
