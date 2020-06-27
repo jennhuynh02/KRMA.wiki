@@ -2,7 +2,7 @@
 
 [Link](https://krmaa.herokuapp.com/) to live webpage.
 
-## KRMA Design Documents:
+## KRMA Design Documents
 
 * [Background and Overview](https://github.com/jennhuynh02/treasure-box/wiki/Background-and-Overview)
 
