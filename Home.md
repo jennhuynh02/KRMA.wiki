@@ -1,6 +1,6 @@
 # Welcome to the KRMA wiki!
 
-Link to live webpage: https://krmaa.herokuapp.com/
+[Link](https://krmaa.herokuapp.com/) to live webpage.
 
 ## KRMA Design Documents:
 
