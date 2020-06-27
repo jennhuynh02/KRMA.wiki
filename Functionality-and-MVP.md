@@ -12,11 +12,6 @@
 - [x] Users can exchange their stashed Karma for random items from the karmic cycle (1 Karma unit = 1 random item).
 - [x] Karmic cycle seeded with baseline media by team.
 
-
-(4) User Option for Gift 
-- [ ] User can select which media option they receive; types include: playlist, quote, surprise, photo 
-- [ ] Store favorited treasure in a collection known as the loot 
-
 (5) Report feature 
 - [x] Flag inappropriate content - report is sent with content to admin that explains what they found offensive about the item
 - [x] User could get warning/deleted)
