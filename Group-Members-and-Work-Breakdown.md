@@ -32,9 +32,9 @@ Frontend:
 ### May 13, 2020 Wednesday
 Backend:
 - [x] Flagged Content Reports schema (James)
-- [x] Admin Account Treasure Box create, retrieve current, retrieve new, delete features (James)
+- [x] Admin Account KRMA create, retrieve current, retrieve new, delete features (James)
 - [x] DINO setup for Heroku website pings - faster load (James)
-- [x] User Treasure delete feature (Jennifer)
+- [x] User karma delete feature (Jennifer)
 - [x] Seed DB (Joshua - collect content from all team members)
 
 Frontend:
@@ -43,29 +43,28 @@ Frontend:
 ### May 14, 2020 Thursday
 Backend:
 - [x] Key Count Edit/Render (James)
-- [x] Update Treasure Owner Id Method (James)
+- [x] Update Karma Owner Id Method (James)
 
 Frontend:
-- [x] Key Limitations for Treasure Withdrawal (James & Jennifer)
+- [x] Key Limitations for Karma Withdrawal (James & Jennifer)
 - [x] Read Me (Michael & Josh)
 - [x] CSS Styling (Michael & Josh & Jennifer)
 
 ### May 15-17, 2020 Friday, Saturday, Sunday (Finishing touches)
 For reports page:
 - [x] Flagged Content Reports Create/Update Methods (James)
-Method to update user: karma item :id so that it will be blacklisted by this user - create a blacklisted items hash for each user.  User will never receive this particular item again when fetching from the treasure box. (James)
+Method to update user: karma item :id so that it will be blacklisted by this user - create a blacklisted items hash for each user. User will never receive this particular item again when fetching from the Karma store. (James)
 
-For admin items, item, and retrieve treasure:
+For admin items, item, and retrieve Karma:
 - [x] Render preview for urls. (Jennifer)
 - [x] Add report item as inappropriate on collection item component. (James)
-- [x] Create method to report treasure and render a message to user that item has been flagged. (James)
+- [x] Create method to report Karma and render a message to user that item has been flagged. (James)
 - [x] Change height and width to display nicely. (James)
 - [x] Edit delete button. (James and Jennifer)
-- [x] Style boxes rendering treasures that are other than pictures. (Jennifer)
-- [x] Seed treasure thoughtfully. (Team)
+- [x] Style boxes rendering Karma items other than pictures. (Jennifer)
+- [x] Seed Karma thoughtfully. (Team)
 - [x] Items shift upon hover, to indicate to user that it is a selection that can be clicked. (James)
 
 For upload page:
 - [x] Render successful upload message upon submit. (James)
 - [x] Make sure modal closes upon onclick outside of child modal. (Jennifer)
-
