@@ -12,5 +12,5 @@
 
 * [Group Members and Work Breakdown](https://github.com/jennhuynh02/KRMA/wiki/Group-Members-and-Work-Breakdown)
 
-**Group Leader:** Jennifer Huynh  
+**Team Lead:** Jennifer Huynh  
 **Group Members:** James Jiang, Michael Murry, Joshua Silva-Roland, Jennifer Huynh
